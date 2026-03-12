@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הוסף מתכון</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <button id="back-button" class="icon-button" aria-label="חזור">← חזור</button>
+    <h1>הוסף מתכון חדש</h1>
+  </header>
+
+  <main class="app-main">
+    <section class="recipe-section">
+      <div class="field">
+        <label for="title">שם המתכון</label>
+        <input id="title" type="text" />
+      </div>
+
+      <div class="field">
+        <label for="ingredients">מצרכים (מופרדים בפסיק)</label>
+        <textarea id="ingredients" rows="4"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="instructions">הוראות (שורה חדשה לכל שלב)</label>
+        <textarea id="instructions" rows="6"></textarea>
+      </div>
+
+      <button id="save-recipe" class="control-button primary">שמור מתכון</button>
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <script type="module" src="add-recipe.js"></script>
+</body>
+</html>

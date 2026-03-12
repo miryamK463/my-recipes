@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מתכון - בישול קולית</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <button id="back-button" class="icon-button" aria-label="חזור">← חזור</button>
+    <h1 id="recipe-title">טוען מתכון...</h1>
+    <p class="subtitle" id="recipe-subtitle">בחר קצב והשהיה, ואז לחץ התחלה.</p>
+  </header>
+
+  <main class="app-main recipe-detail">
+    <section class="recipe-section">
+      <h2>מצרכים</h2>
+      <ul id="ingredients-list" class="recipe-list"></ul>
+    </section>
+
+    <section class="recipe-section">
+      <h2>הוראות</h2>
+      <ol id="instructions-list" class="recipe-list"></ol>
+    </section>
+
+  </main>
+
+  <div class="control-bar">
+    <button id="start-btn" class="control-button primary">התחל בישול</button>
+    <button id="pause-btn" class="control-button" disabled>השהה</button>
+    <button id="stop-btn" class="control-button" disabled>עצור</button>
+  </div>
+
+  <script type="module" src="recipe-logic.js"></script>
+</body>
+</html>

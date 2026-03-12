@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מתכונים מוקראים</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-row">
+      <h1>מתכונים מוקראים</h1>
+      
+      <div class="header-actions">
+        <span id="user-greeting" class="user-badge">טוען...</span>
+        <button id="theme-toggle" class="control-button secondary">🌙</button>
+        <button id="settings-btn" class="control-button secondary">⚙️ הגדרות</button>
+        <button id="logout-btn" class="control-button secondary">התנתק</button>
+      </div>
+    </div>
+    
+    <p class="subtitle">בחר מתכון והקשב להדרכה קולית</p>
+
+    <div class="search-row">
+      <input id="recipe-search" class="search-input" type="text" placeholder="חפש מתכון או מצרך..." />
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div id="recipe-grid" class="recipe-grid"></div>
+  </main>
+
+  <button class="add-recipe-float" onclick="window.location.href='add-recipe.html'" title="הוסף מתכון">+</button>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

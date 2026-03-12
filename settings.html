@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>הגדרות</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <button id="back-button" class="icon-button" aria-label="חזור">← חזור</button>
+    <h1>הגדרות הדיבור והנושא</h1>
+  </header>
+
+  <main class="settings-page">
+    <section class="settings-card">
+      <div class="field">
+        <label for="theme-select">ערכת צבע</label>
+        <select id="theme-select">
+          <option value="light">בהיר</option>
+          <option value="dark">כהה</option>
+          <option value="sepia">ספיה</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="speech-rate">מהירות הקראה</label>
+        <input id="speech-rate" type="range" min="0.6" max="1.8" step="0.1" />
+        <span id="speech-rate-value" class="field-note"></span>
+      </div>
+
+      <div class="field">
+        <label for="delay-time">השהיה בין פריטים (בשניות)</label>
+        <input id="delay-time" type="number" min="0" max="10" step="0.5" />
+        <span id="delay-time-value" class="field-note"></span>
+      </div>
+
+      <div class="field">
+        <label for="voice-select">בחר קול</label>
+        <select id="voice-select"></select>
+      </div>
+
+      <button id="save-btn" class="control-button primary">שמור הגדרות</button>
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <script type="module" src="settings.js"></script>
+</body>
+</html>
